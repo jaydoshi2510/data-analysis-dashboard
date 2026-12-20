@@ -1,0 +1,121 @@
+ticket_id,date,category,priority,channel,resolution_hours,csat,agent,team,reopened
+SIM-0001,2026-01-05,Account Access,Medium,Chat,1.75,5,agent_05,Technical Support,false
+SIM-0002,2026-01-05,Network,Medium,Email,26.89,4,agent_08,Technical Support,false
+SIM-0003,2026-01-05,Account Access,Medium,Email,2.15,,agent_02,Technical Support,false
+SIM-0004,2026-01-05,Account Access,High,Chat,3.94,5,agent_02,Technical Support,false
+SIM-0005,2026-01-06,Network,Low,Portal,12.25,,agent_01,Technical Support,false
+SIM-0006,2026-01-06,Software,Medium,Phone,3.82,4,agent_08,Technical Support,false
+SIM-0007,2026-01-06,Software,Low,Email,3.92,5,agent_01,Technical Support,false
+SIM-0008,2026-01-07,Network,Medium,Email,29.67,4,agent_03,Service Desk,false
+SIM-0009,2026-01-07,Software,Low,Portal,56.67,3,agent_01,Service Desk,false
+SIM-0010,2026-01-07,Account Access,Low,Portal,6.69,5,agent_07,Applications Support,false
+SIM-0011,2026-01-07,Hardware,High,Chat,3.31,5,agent_06,Applications Support,false
+SIM-0012,2026-01-08,Software,Low,Portal,1.93,5,agent_03,Service Desk,false
+SIM-0013,2026-01-08,Hardware,Medium,Email,14.39,5,agent_05,Applications Support,false
+SIM-0014,2026-01-08,Hardware,Low,Portal,88.59,2,agent_03,Applications Support,false
+SIM-0015,2026-01-08,Network,High,Phone,3.44,4,agent_08,Technical Support,false
+SIM-0016,2026-01-08,Network,Medium,Portal,22.69,4,agent_05,Technical Support,false
+SIM-0017,2026-01-09,Account Access,Medium,Chat,1.95,5,agent_08,Service Desk,false
+SIM-0018,2026-01-09,Software,Medium,Email,5.73,,agent_06,Service Desk,false
+SIM-0019,2026-01-12,Account Access,High,Email,0.98,5,agent_03,Technical Support,false
+SIM-0020,2026-01-12,Billing,Medium,Phone,6.14,5,agent_02,Applications Support,false
+SIM-0021,2026-01-12,Software,Medium,Portal,11.97,,agent_03,Service Desk,false
+SIM-0022,2026-01-13,Software,High,Portal,3.89,,agent_06,Technical Support,false
+SIM-0023,2026-01-13,Software,Medium,Portal,9.58,4,agent_04,Technical Support,false
+SIM-0024,2026-01-14,Email & Collaboration,Critical,Chat,1.45,5,agent_03,Service Desk,false
+SIM-0025,2026-01-14,Billing,Medium,Email,4.38,,agent_01,Service Desk,true
+SIM-0026,2026-01-14,Email & Collaboration,Medium,Chat,10.33,,agent_01,Technical Support,false
+SIM-0027,2026-01-15,Software,Medium,Portal,5.77,5,agent_03,Applications Support,false
+SIM-0028,2026-01-15,Network,Critical,Portal,3.00,5,agent_07,Service Desk,false
+SIM-0029,2026-01-16,Network,High,Portal,6.42,5,agent_08,Applications Support,false
+SIM-0030,2026-01-16,Billing,High,Chat,9.12,,agent_05,Technical Support,false
+SIM-0031,2026-01-16,Email & Collaboration,Medium,Portal,4.43,,agent_05,Applications Support,false
+SIM-0032,2026-01-19,Software,Low,Portal,6.99,4,agent_03,Technical Support,false
+SIM-0033,2026-01-19,Network,Medium,Chat,3.66,,agent_03,Service Desk,false
+SIM-0034,2026-01-19,Hardware,High,Email,7.34,,agent_08,Technical Support,false
+SIM-0035,2026-01-19,Email & Collaboration,Low,Phone,14.28,5,agent_01,Applications Support,false
+SIM-0036,2026-01-19,Software,Low,Portal,22.53,,agent_08,Service Desk,false
+SIM-0037,2026-01-20,Network,Medium,Portal,8.45,5,agent_01,Service Desk,false
+SIM-0038,2026-01-20,Network,Medium,Portal,6.53,5,agent_08,Service Desk,false
+SIM-0039,2026-01-21,Software,Low,Email,7.66,5,agent_07,Technical Support,false
+SIM-0040,2026-01-21,Account Access,Medium,Chat,1.74,4,agent_08,Service Desk,false
+SIM-0041,2026-01-21,Software,Low,Chat,23.27,5,agent_08,Service Desk,false
+SIM-0042,2026-01-22,Billing,Medium,Portal,12.52,4,agent_05,Applications Support,false
+SIM-0043,2026-01-22,Account Access,High,Phone,0.62,5,agent_07,Applications Support,false
+SIM-0044,2026-01-23,Software,Medium,Email,4.66,5,agent_02,Service Desk,false
+SIM-0045,2026-01-23,Billing,High,Portal,11.80,5,agent_07,Service Desk,false
+SIM-0046,2026-01-23,Software,High,Chat,4.80,,agent_01,Applications Support,false
+SIM-0047,2026-01-26,Account Access,Critical,Email,0.76,,agent_06,Service Desk,false
+SIM-0048,2026-01-26,Account Access,Low,Email,1.85,5,agent_03,Applications Support,false
+SIM-0049,2026-01-27,Software,Medium,Email,9.92,,agent_02,Service Desk,false
+SIM-0050,2026-01-28,Email & Collaboration,Medium,Chat,10.42,5,agent_06,Applications Support,false
+SIM-0051,2026-01-28,Hardware,Medium,Email,27.63,4,agent_04,Applications Support,false
+SIM-0052,2026-01-28,Network,Low,Email,26.01,,agent_01,Technical Support,false
+SIM-0053,2026-01-29,Network,Low,Portal,11.75,4,agent_06,Technical Support,true
+SIM-0054,2026-01-29,Email & Collaboration,Medium,Phone,7.13,5,agent_04,Service Desk,false
+SIM-0055,2026-01-30,Software,Medium,Portal,12.83,,agent_05,Service Desk,true
+SIM-0056,2026-01-30,Account Access,Medium,Email,4.53,5,agent_08,Applications Support,false
+SIM-0057,2026-02-02,Hardware,Low,Email,9.77,5,agent_05,Applications Support,false
+SIM-0058,2026-02-03,Network,Low,Phone,41.52,4,agent_02,Service Desk,false
+SIM-0059,2026-02-03,Software,Low,Portal,20.90,5,agent_08,Service Desk,false
+SIM-0060,2026-02-03,Billing,Medium,Chat,3.78,,agent_08,Applications Support,true
+SIM-0061,2026-02-03,Software,Low,Portal,37.35,3,agent_02,Technical Support,true
+SIM-0062,2026-02-03,Hardware,Low,Email,14.71,4,agent_02,Technical Support,false
+SIM-0063,2026-02-04,Network,Medium,Portal,9.12,5,agent_05,Service Desk,false
+SIM-0064,2026-02-04,Hardware,Medium,Email,8.28,4,agent_02,Applications Support,true
+SIM-0065,2026-02-05,Account Access,Low,Portal,5.64,5,agent_07,Applications Support,false
+SIM-0066,2026-02-05,Software,Medium,Portal,8.36,5,agent_04,Technical Support,false
+SIM-0067,2026-02-06,Billing,Medium,Email,8.06,4,agent_03,Technical Support,false
+SIM-0068,2026-02-06,Hardware,Medium,Chat,9.61,5,agent_02,Service Desk,false
+SIM-0069,2026-02-09,Hardware,High,Email,13.58,4,agent_01,Applications Support,true
+SIM-0070,2026-02-09,Account Access,Medium,Portal,4.51,4,agent_06,Applications Support,false
+SIM-0071,2026-02-09,Network,Medium,Phone,15.11,5,agent_01,Applications Support,false
+SIM-0072,2026-02-10,Network,Critical,Chat,1.92,5,agent_04,Applications Support,false
+SIM-0073,2026-02-10,Hardware,High,Email,20.79,5,agent_08,Technical Support,false
+SIM-0074,2026-02-10,Account Access,Medium,Portal,1.05,4,agent_03,Technical Support,false
+SIM-0075,2026-02-10,Software,Medium,Portal,3.83,4,agent_08,Applications Support,false
+SIM-0076,2026-02-10,Account Access,Low,Phone,7.09,,agent_08,Service Desk,false
+SIM-0077,2026-02-12,Email & Collaboration,Medium,Email,7.12,5,agent_04,Service Desk,false
+SIM-0078,2026-02-12,Network,Low,Email,10.18,5,agent_06,Applications Support,false
+SIM-0079,2026-02-13,Network,Low,Email,26.35,4,agent_08,Technical Support,false
+SIM-0080,2026-02-13,Software,Medium,Portal,11.93,4,agent_03,Service Desk,false
+SIM-0081,2026-02-13,Billing,Critical,Email,5.67,5,agent_01,Technical Support,false
+SIM-0082,2026-02-13,Software,Medium,Email,8.82,4,agent_01,Applications Support,false
+SIM-0083,2026-02-16,Billing,Medium,Portal,34.45,,agent_04,Service Desk,false
+SIM-0084,2026-02-16,Network,High,Portal,7.00,,agent_02,Technical Support,false
+SIM-0085,2026-02-16,Software,Medium,Chat,25.94,,agent_02,Applications Support,false
+SIM-0086,2026-02-17,Email & Collaboration,Medium,Chat,49.79,3,agent_08,Technical Support,false
+SIM-0087,2026-02-17,Software,Medium,Email,6.60,4,agent_03,Service Desk,false
+SIM-0088,2026-02-18,Hardware,Medium,Portal,28.34,,agent_07,Service Desk,false
+SIM-0089,2026-02-18,Network,Medium,Email,10.07,5,agent_03,Technical Support,false
+SIM-0090,2026-02-18,Software,High,Chat,2.43,5,agent_04,Applications Support,false
+SIM-0091,2026-02-18,Software,Medium,Portal,17.18,,agent_08,Applications Support,false
+SIM-0092,2026-02-18,Hardware,High,Chat,8.15,,agent_03,Applications Support,false
+SIM-0093,2026-02-18,Software,High,Portal,4.94,5,agent_02,Technical Support,false
+SIM-0094,2026-02-19,Network,Medium,Portal,13.46,5,agent_06,Technical Support,false
+SIM-0095,2026-02-19,Software,Medium,Chat,2.95,5,agent_02,Applications Support,false
+SIM-0096,2026-02-19,Hardware,Low,Portal,71.33,3,agent_02,Technical Support,false
+SIM-0097,2026-02-20,Billing,Low,Phone,27.79,4,agent_04,Service Desk,false
+SIM-0098,2026-02-20,Hardware,Low,Portal,19.56,5,agent_03,Technical Support,false
+SIM-0099,2026-02-23,Hardware,High,Phone,40.20,4,agent_08,Service Desk,false
+SIM-0100,2026-02-23,Email & Collaboration,High,Email,7.08,4,agent_02,Technical Support,false
+SIM-0101,2026-02-23,Account Access,Medium,Portal,1.14,5,agent_02,Service Desk,false
+SIM-0102,2026-02-23,Account Access,Medium,Email,3.69,5,agent_01,Service Desk,false
+SIM-0103,2026-02-23,Software,Medium,Chat,11.38,5,agent_03,Technical Support,false
+SIM-0104,2026-02-23,Billing,High,Chat,14.80,5,agent_08,Technical Support,false
+SIM-0105,2026-02-23,Software,High,Chat,2.10,5,agent_02,Technical Support,false
+SIM-0106,2026-02-23,Software,Medium,Email,6.25,5,agent_02,Technical Support,false
+SIM-0107,2026-02-23,Network,Medium,Portal,16.05,5,agent_06,Applications Support,false
+SIM-0108,2026-02-24,Hardware,Medium,Portal,4.90,4,agent_06,Service Desk,false
+SIM-0109,2026-02-24,Account Access,Low,Email,1.93,4,agent_05,Technical Support,false
+SIM-0110,2026-02-24,Software,Medium,Portal,1.95,5,agent_07,Service Desk,false
+SIM-0111,2026-02-24,Billing,Medium,Chat,7.38,4,agent_03,Technical Support,false
+SIM-0112,2026-02-24,Account Access,High,Email,2.90,5,agent_08,Applications Support,false
+SIM-0113,2026-02-25,Billing,Medium,Portal,4.34,5,agent_03,Technical Support,false
+SIM-0114,2026-02-25,Email & Collaboration,Low,Portal,10.13,5,agent_02,Technical Support,false
+SIM-0115,2026-02-25,Billing,High,Email,9.00,,agent_07,Applications Support,false
+SIM-0116,2026-02-25,Account Access,Medium,Portal,6.89,4,agent_08,Service Desk,false
+SIM-0117,2026-02-26,Software,Medium,Portal,5.95,5,agent_02,Service Desk,false
+SIM-0118,2026-02-27,Network,Low,Portal,23.41,,agent_03,Service Desk,false
+SIM-0119,2026-02-27,Hardware,Medium,Email,8.00,,agent_02,Technical Support,false
+SIM-0120,2026-02-27,Hardware,High,Email,5.17,5,agent_08,Service Desk,false
