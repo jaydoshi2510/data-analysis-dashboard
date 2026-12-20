@@ -1,8 +1,8 @@
-# Data Analysis Dashboard — Support Operations
+# Data Analysis Dashboard, Support Operations
 
 A Python command-line tool that analyses support-ticket CSV data and reports
 volume, resolution time, SLA-style breaches, customer satisfaction (CSAT),
-reopen rate, and weekly trend — as a terminal report with text bar charts,
+reopen rate, and weekly trend, as a terminal report with text bar charts,
 as JSON, or as a standalone HTML report with inline SVG charts.
 
 Built with the **Python 3.10+ standard library only**: no packages to install,
@@ -33,13 +33,13 @@ that can be shared with non-technical readers.
 
 - **Volume breakdowns** by category, priority, channel, and team, with
   terminal text bar charts.
-- **Resolution time**: overall average and median (the median matters —
+- **Resolution time**: overall average and median (the median matters -
   resolution times are right-skewed, so a few long tickets pull the average
   up), plus average/median per category.
 - **SLA-style breach rate by priority** against illustrative targets
   (Critical 4h, High 8h, Medium 24h, Low 48h; a ticket breaches only when
   resolution time is strictly over target).
-- **CSAT** average, response count, and response rate — blank CSAT values are
+- **CSAT** average, response count, and response rate, blank CSAT values are
   treated as "no response" and excluded from the average rather than counted
   as zero.
 - **Reopen rate** overall and per week.
@@ -47,7 +47,7 @@ that can be shared with non-technical readers.
   and reopen rate per week, plus a trend-direction summary comparing average
   weekly volume in the first half of the period with the second half.
 - **Insights section**: top category, slowest category, highest breach rate,
-  trend direction, and a CSAT/reopen summary — each derived directly from the
+  trend direction, and a CSAT/reopen summary, each derived directly from the
   computed numbers.
 - **`--json` output** of the full summary for scripting or further analysis.
 - **`--html PATH` report**: one standalone HTML file with inline CSS and
@@ -63,7 +63,7 @@ that can be shared with non-technical readers.
 | Area | Choice |
 | --- | --- |
 | Language | Python 3.10+ |
-| Dependencies | None — standard library only (`csv`, `statistics`, `argparse`, `dataclasses`, `json`, `html`, `collections`, `datetime`) |
+| Dependencies | None, standard library only (`csv`, `statistics`, `argparse`, `dataclasses`, `json`, `html`, `collections`, `datetime`) |
 | Interface | CLI (`python3 -m data_analysis_dashboard`) |
 | Charts | Hand-rendered text bars and inline SVG (no charting library) |
 | Tests | `unittest` (26 tests) |
@@ -75,7 +75,7 @@ git clone https://github.com/jaydoshi2510/data-analysis-dashboard.git
 cd data-analysis-dashboard
 ```
 
-That is all — there is nothing to install. You only need Python 3.10 or newer
+That is all, there is nothing to install. You only need Python 3.10 or newer
 (`python3 --version`).
 
 ## Usage
@@ -225,7 +225,7 @@ python3 -m data_analysis_dashboard --html report.html
 # Wrote HTML report to report.html   (printed to stderr)
 ```
 
-Open `report.html` in any browser. It is a single standalone file — inline
+Open `report.html` in any browser. It is a single standalone file, inline
 CSS and inline SVG bar charts for category volume, channel volume, weekly
 volume, and breach rate, plus summary cards, tables, and insights. `--html`
 can be combined with `--json`; the confirmation message goes to stderr so
@@ -306,7 +306,7 @@ support-operations problem I understand from IT support / application support
 work, as I expand toward data-focused roles. To be clear about what it is and
 is not:
 
-- The data is **simulated** and the SLA targets are illustrative — this does
+- The data is **simulated** and the SLA targets are illustrative, this does
   not use, and does not claim, any employer's real ticket data.
 - It does **not** claim professional data-analyst experience. What it shows is
   the work itself:
@@ -338,4 +338,4 @@ is not:
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Copyright © 2026 Jay Doshi.
+MIT, see [LICENSE](LICENSE). Copyright © 2026 Jay Doshi.
